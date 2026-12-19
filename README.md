@@ -36,7 +36,7 @@ FLUX Kontext is FLUX Kontext for instruction-based image editing with context.
 
 - **63** prompts in this collection
 - **9** Category
-- Last updated: 2026-12-18
+- Last updated: 2026-12-19
 - apimart.ai/model/flux-kontext
 
 ## Browse by Category
